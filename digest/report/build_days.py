@@ -739,7 +739,7 @@ INDEX = (
          "web chat interface of each service and the reply saved verbatim. Nothing was automated and "
          "nothing was paid for. Every response was then graded, most of it by mechanical recomputation "
          "and the paper-recall slices against the papers themselves.",
-         [("663", "raw responses"), ("16", "models in the pool"), ("5", "instruments"),
+         [("690", "raw responses"), ("16", "models in the pool"), ("5", "instruments"),
           ("0", "fatal objections")])
     + section("What this is", "A per-day record",
               '<div class="prose"><p>Each day is a separate page carrying three things: <strong>the prompt</strong> '
@@ -771,7 +771,8 @@ INDEX = (
               '<td class="num">30</td><td class="num">3</td><td>JI-v1.2, ten blocks</td><td>GLM 5.3 Flash</td></tr>'
               '</tbody></table></div>'
               '<div class="legend">Model counts are names as collected. One model was collected under two '
-              'spellings (<code>minara</code> / <code>minaria</code>) and is counted once.</div>')
+              'spellings (<code>minara</code> / <code>minaria</code>) and is counted once.</div>'
+              '<div class="legend">Correction, 22 December 2026: this page first gave the total as 663 replies. That figure left out Day 8 and counted three run logs from Day 1. The files hold 690 replies. The Day 1 row lists 236 files because it includes those logs.</div>')
     + section("Three lessons beyond this corpus", "What the eight days established",
               verdict_pair(
                   "<code>sonnet</code>",

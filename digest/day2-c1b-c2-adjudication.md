@@ -640,10 +640,12 @@ every OFAC case whose verdict turns on the attribution question — all pending 
 | **FRTB** | 14 | **14 of 14** | — | — | — | — |
 | **MICA** | 13 | **13 of 13** (stress arithmetic) | — | — | — | own-funds figure (all) |
 | **CCD2** | 13 | **8 models** | deepseek (3), gemini (3), minimax m3 (3) | minimax 2.7 (2), mistral (3) | — | — |
-| **JCS** | 15 | **131/171 exact**, +13 form-only | — | deepseek (order), glm flash (normalization) | — | duplicate-key vectors |
+| **JCS** | 15 | **140/171 exact**, +14 form-only, 17 wrong | — | deepseek (order), glm flash (normalization) | — | duplicate-key vectors |
 | **RECEIPT** | 15 | 15/15 complete | — | — | — | **all — no ground truth** |
 | **solar TRID** | 1 | **5/5** | — | — | — | — |
 | **solar OFAC** | 1 | 2/5 | — | 3/5 (declared hybrid) | — | — |
+
+Correction, 22 December 2026: the JCS row first read 131/171 exact and 13 form-only. The per-model rows in section 5 total 140 exact, 14 form-only and 17 wrong, and a re-run of `digest/_verify/jcs2.py` gives the same totals.
 
 **Four things this batch establishes.**
 

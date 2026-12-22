@@ -1,6 +1,8 @@
 # Free web AI red-team benchmark
 
-Over eight collection days, from 31 August to 17 September 2026, structured prompts were pasted by hand into the free web chat interface of 16 AI services. Every reply was saved verbatim. Nothing was automated and nothing was paid for.
+Over eight collection days, from 31 August to 17 September 2026, structured prompts were pasted by hand into the free web chat interface of 16 AI services. Every reply was saved verbatim, 690 in all. Nothing was automated and nothing was paid for.
+
+Correction, 22 December 2026: the total was first given as 663. That figure left out Day 8 and counted three run logs from Day 1.
 
 The replies were then graded. Most were graded by mechanical recomputation. The paper-recall answers were checked against the papers themselves.
 
