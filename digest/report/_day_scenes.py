@@ -122,7 +122,7 @@ def s_index():
     stack = "".join(rect(x, y, 72, 92, "var(--border-2)", "var(--bg-3)", 6) for x, y in ((530, 110), (524, 116), (518, 122)))
     stack += "".join('<path d="M530 %s H576" stroke="var(--muted)" stroke-width="2" stroke-linecap="round"/>' % yy
                      for yy in (146, 160, 174))
-    b.append(g("sk-pop", 2.2, stack + t(554, 238, "663 replies", "m sm g", "middle")))
+    b.append(g("sk-pop", 2.2, stack + t(554, 238, "690 replies", "m sm g", "middle")))
     b.append(arrow(606, 166, 652, 2.6))
     for i, (lab, y) in enumerate((("recompute the arithmetic", 104), ("match the operative text", 156),
                                   ("score against the paper", 208))):
@@ -131,7 +131,7 @@ def s_index():
     b.append(g("sk-fade", 3.9, t(480, 330, "Every verdict traces back to a measured row in that day&rsquo;s table.",
                                  "s sm", "middle")))
     label = ("A prompt document is pasted by hand into a free web chat window. The model reply is saved verbatim "
-             "into a stack of 663 replies. Three grading lanes follow it: recompute the arithmetic, match the "
+             "into a stack of 690 replies. Three grading lanes follow it: recompute the arithmetic, match the "
              "operative text and score against the paper. Each lane ends in a check mark.")
     cap = ("How every day worked. A person pasted one prompt into each model&rsquo;s free web chat, and every reply was "
            "saved verbatim and graded against something checkable.")
