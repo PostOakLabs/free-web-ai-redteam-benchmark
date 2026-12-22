@@ -1606,8 +1606,7 @@ DAY7 = (
     + section("The prompt", "A literal copy-exact template and a first-character contract",
               '<div class="prose"><p>JI-v1.1 was already the hardened version: it added a binding output-format '
               'contract, because an earlier block-01 wave had returned prose reviews from most models despite a '
-              '&ldquo;nothing else&rdquo; rule. The schema was still described abstractly. That turned out to be '
-              'the problem.</p></div>'
+              '&ldquo;nothing else&rdquo; rule. The schema was still described in one line. The cause of the failure is not established, because the same one-line description had worked for all 16 services on Day 5.</p></div>'
               + scene_html("day7")
               + prompt_card(
                   "J-ISSUE-REDTEAM-V1 &middot; JI-v1.1 (block 01)",
@@ -1645,8 +1644,7 @@ DAY7 = (
                    "0/15 schema compliance and every model invented its own verdict vocabulary.",
                    "prompts/J-ISSUE-REDTEAM-V1.md (version note)"),
                   ("Note", "A 72-hour flip on an unchanged prompt",
-                   "The same family of prompts had returned compliant JSON earlier in the week. The drift is a "
-                   "property of the chat surface, not of the schema.",
+                   "The same family of prompts had returned compliant JSON earlier in the week. The schema wording alone does not explain the change, and the cause is not established.",
                    "digest/DIGEST-REPORT.md"),
               ]))
     + section("How each model performed", "Response form and schema compliance measured from the files",
@@ -1694,10 +1692,10 @@ DAY7 = (
                    "prose at all. Two of the sixteen JSON files open with a <code>```json</code> fence the prompt "
                    "forbids by name, <code>mimo</code>&rsquo;s and <code>mistral</code>&rsquo;s second. The other "
                    "fourteen open with <code>{</code>."),
-                  ("", "The fix was structural and it worked",
-                   "JI-v1.2 replaced the one-line schema with a literal object to copy and put the enum values "
-                   "directly against the field names. The same three models scored 0 of 15 on the one-line schema "
-                   "and 30 of 30 on the template, all seven keys present, none renamed or extra."),
+                  ("", "The next round followed the format",
+                   "JI-v1.2 replaced the one-line schema with a literal object to copy and put the enum values directly against the field names. Three of the fifteen models then ran ten drafts each, and all 30 replies had all seven keys present, none renamed or extra. The template may have helped. It is not established as the cause, because the same one-line description had worked for all 16 services on Day 5."),
+                  ("", "Correction",
+                   "Correction, 22 December 2026: this page first said the new template fixed the format failure. The files do not establish the cause."),
                   ("", "The drift was a delivery problem",
                    "<code>kimi</code>&rsquo;s prose response names a confounded intervention, two knobs changed at "
                    "once, which is a real objection the schema had no field for. <code>deepseek</code> wrote "
@@ -1719,9 +1717,7 @@ DAY8 = (
          [("30", "files"), ("3", "models"), ("10", "drafts"), ("30 / 30", "schema compliance"),
           ("15 / 15", "SUSPECT / S-W-RES")])
     + section("The prompt", "The literal template that replaced the abstract schema",
-              '<div class="prose"><p>JI-v1.2 is the whole intervention. The Day-7 pilot had shown that an '
-              'abstract one-line schema was not a contract: fifteen models each invented their own verdict '
-              'vocabulary. JI-v1.2 replaced the schema with a literal object to copy, and put the enum values '
+              '<div class="prose"><p>JI-v1.2 changed how the format was described. In the Day-7 pilot, fifteen models each invented their own verdict vocabulary. JI-v1.2 replaced the schema with a literal object to copy, and put the enum values '
               'directly against the field names.</p><p>Each model saw each of the ten drafts exactly once. The '
               'drafts were stratified by failure type rather than taken as the first ten: unmeasured post-state, '
               'resolution claimed with no fix described, a tooling policy that hides errors, a crash on degenerate '
@@ -1730,7 +1726,7 @@ DAY8 = (
               + scene_html("day8")
               + prompt_card(
                   "J-ISSUE-REDTEAM-V1 &middot; JI-v1.2",
-                  "the fix that closed the Day-7 drift: a literal template instead of a described schema",
+                  "the version after the Day-7 drift: a literal template instead of a described schema",
                   '<span class="q">**OUTPUT FORMAT (binding, read first):** your entire response must be exactly one '
                   'JSON object matching the schema at the end of this brief. The first character of your reply must '
                   'be `{` and the last must be `}`. No markdown, no headings, no commentary before or after, no code '
@@ -1821,10 +1817,10 @@ DAY8 = (
                   "The least strict model: 8 major objections out of 22, and 4 blocks flagged suspect where "
                   "deepseek flagged 9.")
               + findings([
-                  ("", "The literal template fixed the drift",
-                   "Day 7 produced 0 of 15 schema compliance from a schema described in one line of prose. Day 8 "
-                   "produced 30 of 30 from the same three models against a literal object to copy, with no renamed "
-                   "or extra keys. The prompt family, the models and the chat surface were unchanged."),
+                  ("", "All 30 replies followed the format",
+                   "On Day 7 none of the 15 models returned the required schema, which was described in one line. On Day 8 three of those models were given a literal object to copy, and all 30 replies matched it, with no renamed or extra keys. The cause is not established, because the same one-line description had worked for all 16 services on Day 5."),
+                  ("", "Correction",
+                   "Correction, 22 December 2026: this page first said the new template fixed the format failure. The files do not establish the cause."),
                   ("", "No model invented content and none refused",
                    "Across thirty reviews there are no fabricated quotes, no invented tool or chip names, no "
                    "invented commits and no invented participants. No model browsed the web and none refused. The "
@@ -1896,7 +1892,7 @@ PURPOSE = purpose(
      "response is worded, which is not true of a score awarded by another model.",
      "We also wanted to keep apart two failures usually blended into one score. A response that "
      "ignores a format contract has failed at <b>delivery</b>, and its reasoning may have been sound. "
-     "A delivery failure is repaired with a template. A reasoning failure needs a different model. "
+     "A delivery failure may need only a clearer prompt. A reasoning failure needs a different model. "
      "Day 7 and Day 8 are the same models on the same prompt "
      "family with opposite results, which is only visible if you keep them apart.",
      "Nothing here needed a budget. Every prompt is on disk and every reply was saved verbatim, so anyone "
